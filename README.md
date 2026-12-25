@@ -44,7 +44,7 @@
 2. Open up Rex and go to **Settings**.
 3. Navigate to **Themes > Import > Import a Ghostty or iTerm theme file** and click **Import**.
 4. Navigate to where you downloaded the theme and select it.
-5. The theme now should be available for use in the custom themes section.
+5. The theme now should be available for use in the custom themes section (Light Mode for Latte and Dark Mode for the rest).
 
 ## 💝 Thanks to
 
