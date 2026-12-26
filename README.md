@@ -46,6 +46,12 @@
 4. Navigate to where you downloaded the theme and select it.
 5. The theme now should be available for use in the custom themes section (Light Mode for Latte and Dark Mode for the rest).
 
+Or you can use the `rex` CLI if you have remote control turned on: 
+
+```bash
+rex do client.theme.import path="<absolute path to theme file>"
+```
+
 ## 💝 Thanks to
 
 - [yahddyyp](https://github.com/yahddyyp)
